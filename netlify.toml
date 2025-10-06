@@ -1,0 +1,8 @@
+[build]
+  publish = "public"
+  command = ""
+
+[dev]
+  framework = ""
+
+# Jeśli chcesz dodać proxy do backendu podczas developmentu, możesz skonfigurować netlify.toml lub ustawienia w Netlify UI.
